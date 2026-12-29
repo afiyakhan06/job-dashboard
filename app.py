@@ -13,7 +13,6 @@ loc = loc.replace({"Bangalore": "Bengaluru", "Gurgaon": "Gurugram"})
 st.title("India Job Market Dashboard")
 st.caption("Source: Naukri job postings, March 2023 (Kaggle)")
 city = st.selectbox("City", ["All"] + loc.value_counts().head(10).index.tolist())
-city = st.selectbox("City", ["All"] + loc.value_counts().head(10).index.tolist())
 if city != "All":
     df = df.loc[loc[loc == city].index.unique()]
 
