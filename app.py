@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-df = pd.read_csv("jobs_small.csv.gz").drop_duplicates()
+df = pd.read_csv("jobs_small.csv")
 
 loc = df["location"].dropna().str.replace(r"\(.*?\)", "", regex=True)
 loc = loc.str.replace("Bangalore/Bengaluru", "Bengaluru")
